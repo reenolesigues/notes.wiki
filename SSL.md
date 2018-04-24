@@ -48,3 +48,13 @@ If I want to check to which key or certificate a particular CSR belongs you can 
 ## Combination
 In some cases it is advantageous to combine multiple pieces of the X.509 infrastructure into a single file.  One common example would be to combine both the private key and public key into the same certificate.
 The easiest way to combine certs keys and chains is to convert each to a PEM encoded certificate then simple copy the contents of each file into a new file.   This is suitable for combining files to use in applications lie Apache.
+
+## COMBINE CERTIFICATE CHAIN:
+Be sure to follow/match server certificate extension
+> cat CACertificate-INTERMEDIATE-1.cer ServerCertificate.cer > all.cer
+
+## Generating Keystore from certificate chain and key
+> openssl pkcs12 -export -in all.cer -inkey services-prod.homecredit.ph.key -out hckeystore-prod.p12
+
+## Checking Certificate Chain:
+> openssl s_client -showcerts -connect osbcs.ph00c3cs.ph.infra:443 <-tls1_2>
