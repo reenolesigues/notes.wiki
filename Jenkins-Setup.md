@@ -42,14 +42,8 @@ SU to jenkins : sudo su -s /bin/bash jenkins (not recommended)
 
 Jenkins default home : /var/lib/jenkins/
 Jenkins default logs : /var/log/jenkins/
-====================================================================================
 
+keytool -import -alias "jenkins_key" -keystore "/home/reeno.lesigues/.keystore/KeyStore.jks" -file ~/Documents/Certificates/jenkins-ci.org.key
 
-For adding git to known_hosts
-git ls-remote -h git@ph-vx58.office.homecredit.ph:hcph-webservices/dawani-eureka.git
-
-keytool -import -alias "jenkins_key" -keystore "/home/reeno.lesigues/.keystore/HCKeyStore.jks" -file ~/Documents/Certificates/jenkins-ci.org.key
-
-#Import certificate to cacerts
+## Import certificate to cacerts
 keytool -import -alias "spring" -keystore "/home/reeno.lesigues/Documents/Applications/jdk1.8.0_144/jre/lib/security/cacerts" -file /home/reeno.lesigues/Documents/Certificates/root.cer
-============================================
