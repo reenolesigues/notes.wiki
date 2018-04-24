@@ -1,10 +1,10 @@
 # SSL Certificates
 
 ## Encoding Extensions
-	### .der
-		binary encoded
-	### .pem
-		base64 encoded
+### .der
+binary encoded
+### .pem
+base64 encoded
 ## Certificate Extensions
 	### .cer (for linux)
 		* could be der(binary) encoded or pem(base64) encoded
