@@ -18,3 +18,7 @@ Open ports on external server
 ## Tracking
 Location tracking of IP
 > geoip
+
+## Genrating SSH Keys
+> ssh-keygen -t rsa -b 4096 -C "reeno.lesigues@example.com"
+
