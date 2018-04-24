@@ -17,10 +17,10 @@
 * can be PEM/DER encoded
 
 ## View PEM encoded certificate
-> openssl x509 -in cert.pem/.cer/.crt -text -noout
+> openssl x509 -in cert.pem/.cer/.crt -text -noout <
 if error, you are viewing a binary/DER encoded certificate
 ## View DER encoded Certificate
-> openssl x509 -in certificate.der/.cer/.crt -inform der -text -noout
+> openssl x509 -in certificate.der/.cer/.crt -inform der -text -noout <
 if error, you are viewing a base64/PEM encoded certificate
 ## View key content
-> openssl rsa -noout -text -in server.key
+> openssl rsa -noout -text -in server.key <
