@@ -54,7 +54,8 @@ Be sure to follow/match server certificate extension
 > cat CACertificate-INTERMEDIATE-1.cer ServerCertificate.cer > all.cer
 
 ## Generating Keystore from certificate chain and key
-> openssl pkcs12 -export -in all.cer -inkey services-prod.homecredit.ph.key -out hckeystore-prod.p12
+> openssl pkcs12 -export -in all.cer -inkey services.key -out keystore.p12
 
 ## Checking Certificate Chain:
-> openssl s_client -showcerts -connect osbcs.ph00c3cs.ph.infra:443 <-tls1_2>
+> openssl s_client -showcerts -connect url.com:443 <-tls1_2>
+
