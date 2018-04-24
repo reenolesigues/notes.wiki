@@ -9,6 +9,7 @@ Free/used memory
 ## Networks
 Connectivity check
 > ping
+
 > telnet
 
 Open ports on external server
