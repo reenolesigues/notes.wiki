@@ -24,3 +24,5 @@ When an expression will not fit on a single line, break it according to these ge
 * Align the new line with the beginning of the expression at the same level on the previous line
 If the above rules lead to confusing code or to code that's squished up against the right margin, just indent 8 spaces instead.
 
+## Placement
+Declarations are only put at the beginning of blocks. (A block is any code surrounded by curly braces "{" and "}".)
