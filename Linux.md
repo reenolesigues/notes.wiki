@@ -22,3 +22,6 @@ Location tracking of IP
 ## Generating SSH Keys
 > ssh-keygen -t rsa -b 4096 -C "reeno.lesigues@gmail.com"
 
+## Disabling firewall
+>systemctl stop firewalld.service
+
