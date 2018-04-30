@@ -37,7 +37,7 @@
 
 	
 Notes :
-Jenkin Configurations : /etc/sysconfig/jenkins
+Jenkin Configurations : /etc/sysconfig/jenkins/jenkins
 SU to jenkins : sudo su -s /bin/bash jenkins (not recommended)
 
 Jenkins default home : /var/lib/jenkins/
