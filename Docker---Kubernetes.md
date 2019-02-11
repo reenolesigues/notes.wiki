@@ -10,7 +10,18 @@ docker-machine stop default
 docker build -f /path/to/a/Dockerfile -t <app_tag> .
 ## Run docker image Dockerfile
 docker run <image_name>
-> asd
+> FROM openjdk:8-jdk-alpine
+VOLUME /tmp
+ARG DEPENDENCY=target/dependency
+COPY ${DEPENDENCY}/BOOT-INF/lib /app/lib
+COPY ${DEPENDENCY}/META-INF /app/META-INF
+COPY ${DEPENDENCY}/BOOT-INF/classes /app
+ENTRYPOINT ["java","-cp","app:app/lib/*","org.wry.services.dockerkube.DockerKubeDemoRunner"]
 ## Run docker image via docker compose (docker-compose.yml) - for multiple services
 docker-compose up
-> asd
+> version: '0.0.1-SNAPSHOT'
+services:
+  web:
+    build: .
+    ports:
+     - "8083:8083"
