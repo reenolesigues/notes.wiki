@@ -16,7 +16,7 @@ ARG DEPENDENCY=target/dependency
 COPY ${DEPENDENCY}/BOOT-INF/lib /app/lib
 COPY ${DEPENDENCY}/META-INF /app/META-INF
 COPY ${DEPENDENCY}/BOOT-INF/classes /app
-ENTRYPOINT ["java","-cp","app:app/lib/*","org.wry.services.dockerkube.DockerKubeDemoRunner"]<
+ENTRYPOINT ["java","-cp","app:app/lib/*","org.wry.services.dockerkube.DockerKubeDemoRunner"]
 ## Run docker image via docker compose (docker-compose.yml) - for multiple services
 docker-compose up
 > version: '0.0.1-SNAPSHOT'
@@ -25,3 +25,4 @@ services:
     build: .
     ports:
      - "8083:8083"
+  <other_web_service>
