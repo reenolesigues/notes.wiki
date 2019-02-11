@@ -32,6 +32,10 @@ services:
 # Kubernetes [Minikube]
 ## Start minikube
 minikube start
+## View current minikube configuration
+minikube docker-env
+## Set environment variables
+eval $(minikube docker-env)
 ## Deploy docker image to kubernetes
 kubectl run <any_service_name> --image=<docker_image> --port=<service_port> --image-pull-policy=Never
 ## Get all deployed services list
