@@ -26,3 +26,5 @@ services:
     ports:
      - "8083:8083"
   <other_web_service>
+
+# Kubernetes
