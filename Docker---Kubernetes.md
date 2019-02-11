@@ -27,4 +27,14 @@ services:
      - "8083:8083"
   <other_web_service>
 
-# Kubernetes
+# Kubernetes [Minikube]
+## Start minikube
+minikube start
+## Deploy docker image to kubernetes
+kubectl run <any_service_name> --image <docker_image>
+## Get all deployed services list
+kubectl get deployments
+## Get all running services in pods list
+kubectl get pods
+## View minikube dashboard for deployed/running services
+minikube dashboard
