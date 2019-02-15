@@ -31,7 +31,7 @@ services:
 
 # Kubernetes [Minikube]
 ## Start minikube
-minikube start
+minikube start --vm-driver=virtualbox --bootstrapper kubeadm --v=6 --logtostderr
 ## View current minikube configuration
 minikube docker-env
 ## Set environment variables
