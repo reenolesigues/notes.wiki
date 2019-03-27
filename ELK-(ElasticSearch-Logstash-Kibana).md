@@ -1,4 +1,4 @@
-ELK Setup on CentOS7 (Complete Reference at https://www.digitalocean.com/community/tutorials/how-to-install-elasticsearch-logstash-and-kibana-elastic-stack-on-centos-7)
+`ELK Setup on CentOS7 (Complete Reference at https://www.digitalocean.com/community/tutorials/how-to-install-elasticsearch-logstash-and-kibana-elastic-stack-on-centos-7)
 
 Pre Requisites
 	Install OpenJDK 8 (64bit version) `not just copied and pasted jdk, install as root`
@@ -102,4 +102,4 @@ curl -XDELETE localhost:9200/nameofindex
 -------------------------------------------------------------
 
 Kibana 
-			
+			`
