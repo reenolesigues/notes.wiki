@@ -24,4 +24,10 @@ Location tracking of IP
 
 ## Disabling firewall
 >systemctl stop firewalld.service
-
+ 
+## Firewall Enabling
+>systemctl start firewalld
+iptables -L -v 
+firewall-cmd --list-all | grep -i 5044
+firewall-cmd --permanent --zone=public --add-rich-rule=' rule family="ipv4" source address="127.0.0.1" port protocol="tcp" port="5044" accept'
+firewall-cmd --reload 
