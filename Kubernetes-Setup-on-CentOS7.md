@@ -1,4 +1,4 @@
-Kubernetes CentOS7 Setup
+# Kubernetes CentOS7 Setup
 (Reference : https://www.techrepublic.com/article/how-to-install-a-kubernetes-cluster-on-centos-7/)
 
 Sample VMs
