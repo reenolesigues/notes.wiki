@@ -59,3 +59,6 @@ Be sure to follow/match server certificate extension
 ## Checking Certificate Chain:
 > openssl s_client -showcerts -connect url.com:443 <-tls1_2>
 
+
+## Importing certificate to cacerts via Keytool
+> keytool -importcert -file certificate.cer -keystore keystore.jks -alias "Alias" 
