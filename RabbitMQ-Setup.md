@@ -28,6 +28,11 @@ To Cluster:
 	
 To HA and Test (https://www.flux7.com/tutorial/rabbitmq-tutorial-creating-highly-available-message-queues-using-rabbitmq/)
 
+==============================================
+
+
+
+
 rabbitmqadmin declare queue name=reenoqueuetie
 rabbitmqadmin list queues
 rabbitmqadmin delete queue name=hello
@@ -40,7 +45,7 @@ List vhosts
 Create user
 	rabbitmqctl add_user prism prism
 Set user custom tag
-	rabbitmqctl set_user_tags prism prism_microservice
+	rabbitmqctl set_user_tags prism management (set to 'management' to grant admin access - needed for exchange, etc.)
 List users
 	rabbitmqctl list_users
 	
@@ -51,6 +56,7 @@ List permissions to your vhost
 	
 Create an exchange for  acting as message routing agents
 	rabbitmqadmin declare exchange --vhost=hc --user=prism --password=prism name=prism_exchange type=direct durable=true
+	Note: If error check /var/log/rabbitmq/rabbit@er3r3.log for the error (i.e. HTTP access denied: user 'prism' - Not management user)
 Create a failed exchange for  acting as message routing agents
 	rabbitmqadmin declare exchange --vhost=hc --user=prism --password=prism name=prism_failed_exchange type=direct durable=true
 List all exchanges created for the vhost
