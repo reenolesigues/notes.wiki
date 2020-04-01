@@ -8,4 +8,4 @@ Application Landscape Infrastructure (ALI)
 Transition Architectures
 Integration Diagrams
 Access Control Matrix
-Operation Readiness (Operating Model)
+Operation Readiness (Operating Model) - `https://www.vanharen.net/blog/operating-model-canvas-3-minutes/`
